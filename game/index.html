@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kencana Wings — Archipelago Air Rally</title>
+<meta name="description" content="A complete original flight game: thread glowing rings over a volcanic archipelago, then land on the island runway. Keyboard and mouse, offline, no libraries.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='none' stroke='%23ffc440' stroke-width='10'/%3E%3Cpath d='M18 58 L82 42 L58 66 L50 54 Z' fill='%23d63c2e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Kencana Wings flight game canvas"></canvas>
+  <div id="fallback" hidden>
+    <h1>Kencana Wings</h1>
+    <p>This flight game needs a desktop browser with canvas and JavaScript enabled.</p>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+<noscript><p style="color:#fff;font-family:sans-serif;text-align:center">Kencana Wings needs JavaScript to fly.</p></noscript>
+</body>
+</html>
